@@ -7,7 +7,7 @@ members = [
 resolver = "3"
 
 [workspace.package]
-version    = "0.5.7"
+version    = "0.6.0"
 edition    = "2024"
 rust-version = "1.90"
 authors    = ["Sorin Albu-Irimies <mihaiirimies@gmail.com>"]
@@ -42,7 +42,7 @@ crossterm = "0.29"
 clap      = { version = "4", features = ["derive"] }
 
 # Internal crates
-weatherman-core = { path = "crates/weatherman-core", version = "0.5.7" }
+weatherman-core = { path = "crates/weatherman-core", version = "0.6.0" }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"

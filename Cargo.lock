@@ -5376,7 +5376,7 @@ dependencies = [
 
 [[package]]
 name = "weatherman"
-version = "0.5.7"
+version = "0.6.0"
 dependencies = [
  "iced",
  "weatherman-core",
@@ -5384,7 +5384,7 @@ dependencies = [
 
 [[package]]
 name = "weatherman-core"
-version = "0.5.7"
+version = "0.6.0"
 dependencies = [
  "anyhow",
  "chrono",
@@ -5400,7 +5400,7 @@ dependencies = [
 
 [[package]]
 name = "weatherman-tui"
-version = "0.5.7"
+version = "0.6.0"
 dependencies = [
  "anyhow",
  "chrono",
